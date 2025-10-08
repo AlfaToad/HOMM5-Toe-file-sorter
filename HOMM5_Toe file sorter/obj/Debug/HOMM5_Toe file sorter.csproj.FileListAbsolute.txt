@@ -1,0 +1,10 @@
+C:\Users\Serega\Desktop\руководства стим\HoMMV_ToE\HOMM5_Toe file sorter\obj\Debug\HOMM5_Toe file sorter.csproj.AssemblyReference.cache
+C:\Users\Serega\Desktop\руководства стим\HoMMV_ToE\HOMM5_Toe file sorter\obj\Debug\HOMM5_Toe_file_sorter.Properties.Resources.resources
+C:\Users\Serega\Desktop\руководства стим\HoMMV_ToE\HOMM5_Toe file sorter\obj\Debug\HOMM5_Toe file sorter.csproj.GenerateResource.cache
+C:\Users\Serega\Desktop\руководства стим\HoMMV_ToE\HOMM5_Toe file sorter\obj\Debug\HOMM5_Toe file sorter.csproj.CoreCompileInputs.cache
+C:\Users\Serega\Desktop\руководства стим\HoMMV_ToE\HOMM5_Toe file sorter\bin\Debug\HOMM5_Toe file sorter.exe.config
+C:\Users\Serega\Desktop\руководства стим\HoMMV_ToE\HOMM5_Toe file sorter\bin\Debug\HOMM5_Toe file sorter.exe
+C:\Users\Serega\Desktop\руководства стим\HoMMV_ToE\HOMM5_Toe file sorter\bin\Debug\HOMM5_Toe file sorter.pdb
+C:\Users\Serega\Desktop\руководства стим\HoMMV_ToE\HOMM5_Toe file sorter\obj\Debug\HOMM5_Toe file sorter.exe
+C:\Users\Serega\Desktop\руководства стим\HoMMV_ToE\HOMM5_Toe file sorter\obj\Debug\HOMM5_Toe file sorter.pdb
+C:\Users\Serega\Desktop\руководства стим\HoMMV_ToE\HOMM5_Toe file sorter\obj\Debug\HOMM5_Toe_file_sorter.MainForm.resources
